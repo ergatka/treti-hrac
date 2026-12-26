@@ -1,0 +1,10 @@
+{
+  "name": "treti-hrac",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "echo 'Otvor http://127.0.0.1:8347' && python3 -m http.server 8347 --bind 127.0.0.1",
+    "start:wifi": "echo \"Na telefone otvor http://$(ipconfig getifaddr en0):8348\" && python3 -m http.server 8348"
+  }
+}

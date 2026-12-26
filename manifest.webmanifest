@@ -1,0 +1,15 @@
+{
+  "name": "Tretí hráč",
+  "short_name": "Tretí hráč",
+  "description": "Počítadlo skóre a štatistika hier Carcassonne",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#cfdfa8",
+  "theme_color": "#2c4a2e",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
